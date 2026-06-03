@@ -2,7 +2,7 @@
 
 **Real-time fiat corridor health monitoring and smart routing for Stellar anchors.**
 
-AnchorFlow continuously probes SEP-6, SEP-24, and SEP-31 anchors across every registered corridor, aggregates live fee and reliability data, and exposes a routing API that always returns the best available anchor for a given asset pair and destination country. A Soroban smart contract acts as the on-chain source of truth — health attestations are written every epoch and queryable by any contract on Stellar, with no trust in AnchorFlow's server required.
+AnchorFlow continuously probes anchors across every registered corridor, aggregates live fee and reliability data, and exposes a routing API that always returns the best available anchor for a given asset pair and destination country. A Soroban smart contract acts as the on-chain source of truth — health attestations are written every epoch and queryable by any contract on Stellar, with no trust in AnchorFlow's server required.
 
 > Organization: **StellarForge** — forging the infrastructure layer of the Stellar ecosystem.  
 > License: MIT · Built on Stellar
